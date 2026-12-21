@@ -3,14 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Antreo Partners</title>
+<title>Partner with Antreo | ESG data inside your platform</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Partner with Antreo to offer ESG data inside your payment, ERP, treasury or invoicing platform.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Sora:wght@500;600;700&display=swap"><link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Antreo">
+<meta property="og:title" content="Partner with Antreo | ESG data inside your platform">
+<meta property="og:description" content="Partner with Antreo to offer ESG data inside your payment, ERP, treasury or invoicing platform.">
+<link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preload" href="fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap nav"><a class="brand" href="index.html" aria-label="Antreo home"><img class="logo-dark" src="img/logo.png" alt="Antreo" width="600" height="141"><img class="logo-light" src="img/logo-light.png" alt="Antreo" width="600" height="141"></a><ul class="links"><li><a href="platform.html">Platform</a></li><li><a href="who-its-for.html">Who it's for</a></li><li><a href="partners.html" aria-current="page">Partners</a></li><li><a href="about.html">About</a></li><li><a class="btn btn-primary" href="contact.html">Talk to us</a></li></ul><details class="menu"><summary>Menu</summary><ul><li><a href="index.html">Home</a></li><li><a href="platform.html">Platform</a></li><li><a href="who-its-for.html">Who it's for</a></li><li><a href="partners.html" aria-current="page">Partners</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></details></div></header>
-<main>
+<main id="main" tabindex="-1">
 
 <section class="page-hero"><div class="wrap hero-split">
 <div class="copy"><span class="eyebrow">Partners</span>
@@ -55,10 +64,20 @@
 <div class="foot">
 <div><a class="brand" href="index.html" aria-label="Antreo home"><img class="logo-dark" src="img/logo.png" alt="Antreo" width="600" height="141"><img class="logo-light" src="img/logo-light.png" alt="Antreo" width="600" height="141"></a>
 <p style="max-width:38ch">Trusted environmental data from the payments and invoices your business already makes.</p></div>
-<div><h4>Product</h4><ul><li><a href="platform.html">Platform</a></li><li><a href="platform.html#how-it-works">How it works</a></li><li><a href="platform.html#connect">Integrations</a></li></ul></div>
-<div><h4>Company</h4><ul><li><a href="who-its-for.html">Who it's for</a></li><li><a href="partners.html">Partners</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h2>Product</h2><ul><li><a href="platform.html">Platform</a></li><li><a href="platform.html#how-it-works">How it works</a></li><li><a href="platform.html#connect">Integrations</a></li></ul></div>
+<div><h2>Company</h2><ul><li><a href="who-its-for.html">Who it's for</a></li><li><a href="partners.html">Partners</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy notice</a></li></ul></div>
 </div>
-<div class="legal"><span>&copy; 2026 Antreo. All rights reserved.</span><span>ESG intelligence for financial flows</span></div>
+<div class="legal"><div><p>Antreo Limited is a private company limited by shares, registered in Ireland, number 759184.</p><p>Registered office: Regional Development Centre, Dublin Road, Dundalk, Co. Louth, A91 K584, Ireland.</p><p><a href="mailto:martin.eves@antreo.com">martin.eves@antreo.com</a></p></div><span>&copy; 2026 Antreo Limited. All rights reserved.</span></div>
 </div></footer>
+<script>
+// Close the phone menu on Escape or a tap outside it.
+(function () {
+  var menu = document.querySelector(".menu");
+  document.addEventListener("click", function (e) { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape" && menu.open) { menu.open = false; menu.querySelector("summary").focus(); }
+  });
+})();
+</script>
 </body>
 </html>
