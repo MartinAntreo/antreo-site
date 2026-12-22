@@ -466,11 +466,22 @@ main:focus { outline: none; }
 /* match outcomes */
 .note { font-size: 0.85rem; color: var(--muted); }
 .outcomes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-.outcome { display: grid; gap: 12px; align-content: start; justify-items: start; background: var(--paper); }
+.outcome { display: grid; gap: 14px; align-content: start; background: var(--paper); padding-top: 0; overflow: hidden; }
 .outcome p { color: var(--muted); } .outcome p b { color: var(--ink); }
-.pill-wait, .pill-none { background: var(--surface); border: 1px solid var(--line); color: var(--ink); }
-.pill-wait::before { background: none; border: 2px solid var(--leaf); width: 8px; height: 8px; }
-.pill-none::before { background: var(--muted); }
+/* Status colours match the review screens: green agrees, blue to check, grey missing. Always with an icon and words. */
+.status { display: flex; align-items: center; gap: 12px; margin-inline: calc(-1 * clamp(22px, 3vw, 32px)); padding: 16px clamp(22px, 3vw, 32px);
+  font: 600 1.2rem/1.2 var(--display); color: #fff; }
+.status .ic { width: 30px; height: 30px; padding: 5px; border-radius: 50%; background: #fff; stroke-width: 3; }
+.status-ok { background: #1b6e32; } .status-ok .ic { color: #1b6e32; }
+.status-ask { background: #1d5fa8; } .status-ask .ic { color: #1d5fa8; }
+.status-no { background: #565d66; } .status-no .ic { color: #565d66; }
+.conf { display: grid; gap: 7px; width: 100%; max-width: 340px; color: var(--ink); }
+.conf-word { font-weight: 600; }
+.conf-bar { display: block; height: 12px; border-radius: 99px; background: var(--line); overflow: hidden; }
+.conf-bar i { display: block; height: 100%; border-radius: 99px; background: var(--conf); }
+.conf-ends { display: flex; justify-content: space-between; font-size: 0.78rem; color: var(--muted); }
+.conf-ok { --conf: var(--leaf); } .conf-ask { --conf: #3b82d0; } .conf-no { --conf: #868e97; }
+dd .conf { margin-top: 6px; }
 .eg { display: grid; gap: 4px; width: 100%; padding: 12px 14px; border-radius: 8px; background: var(--surface); border: 1px dashed var(--line); font-size: 0.85rem; }
 .fix { margin-block: 32px 20px; display: grid; gap: 16px; }
 .fix-steps { margin: 0; padding: 0; list-style: none; counter-reset: f; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
