@@ -515,7 +515,7 @@ dd .conf { margin-top: 6px; }
 .report-kpis { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .legend { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 0.88rem; }
 .rep-sec { display: grid; gap: 10px; }
-.rep-sec h3 { font-size: 1.05rem; }
+.rep-sec h4 { font-size: 1.05rem; }
 .rep-sec .code { display: inline-block; min-width: 2.2em; color: var(--leaf-strong); }
 .rep { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
 .rep th, .rep td { text-align: left; font-weight: 400; padding: 9px 8px 9px 0; border-top: 1px solid var(--line); vertical-align: top; }
@@ -524,6 +524,7 @@ dd .conf { margin-top: 6px; }
 .src { display: inline-block; font-size: 0.74rem; line-height: 1.2; padding: 5px 9px; border-radius: 99px; white-space: nowrap; border: 1px solid var(--line); color: var(--ink); }
 .src-p { background: var(--mint); border-color: var(--leaf); color: var(--leaf-strong); }
 .src-b { border-color: var(--leaf); }
+.src-r { background: var(--paper); border-color: var(--muted); }
 .src-y { border: 1px dashed var(--muted); color: var(--muted); }
 .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 @media (max-width: 640px) {
@@ -545,3 +546,38 @@ dd .conf { margin-top: 6px; }
 .amounts .tot th, .amounts .tot td { font-weight: 600; border-top: 2px solid var(--leaf); }
 .bd-key { background: var(--paper); font-size: 0.85rem; gap: 8px; }
 .rrow .src { margin-left: 6px; }
+
+/* full-year report: parts, narrative, year comparison and checks */
+.report { gap: 32px; }
+.part { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; padding-top: 32px; border-top: 1px solid var(--line); scroll-margin-top: 90px; }
+.part > h3 { font-size: 1.6rem; color: var(--leaf-strong); }
+.story { display: grid; gap: 12px; max-width: 68ch; }
+.rep-nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.rep-nav a { display: block; padding: 8px 14px; border: 1px solid var(--line); border-radius: 8px; font-size: 0.88rem; font-weight: 500; text-decoration: none; }
+.rep-nav a:hover { border-color: var(--leaf); background: var(--mint); }
+.yr-wrap { overflow-x: auto; }
+.yr, .chk { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+.yr th, .yr td { padding: 9px 0 9px 12px; border-top: 1px solid var(--line); text-align: right; font-weight: 400; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.yr th:first-child { text-align: left; padding-left: 0; white-space: normal; }
+.yr thead th, .chk thead th { border-top: 0; font-weight: 600; font-size: 0.82rem; color: var(--muted); }
+.yr td b { font-weight: 600; }
+.chk th, .chk td { text-align: left; vertical-align: top; font-weight: 400; padding: 12px 14px 12px 0; border-top: 1px solid var(--line); }
+.chk tbody th { width: 28%; font-weight: 600; } .chk td:nth-child(2) { width: 11.5rem; } .chk td:last-child { padding-right: 0; }
+.mark { display: inline-flex; align-items: center; gap: 7px; padding: 5px 11px 5px 6px; border-radius: 99px; color: #fff; font-weight: 600; font-size: 0.82rem; line-height: 1.2; white-space: nowrap; }
+.mark .ic { width: 18px; height: 18px; stroke: currentColor; stroke-width: 3; }
+.mark-ok { background: #1b6e32; } .mark-ask { background: #1d5fa8; } .mark-no { background: #565d66; }
+.plan { display: inline-block; margin-left: 6px; padding: 4px 9px; border: 1px dashed var(--muted); border-radius: 99px; font: 500 0.74rem/1.2 var(--body); letter-spacing: 0; color: var(--muted); vertical-align: middle; }
+.senti { display: grid; gap: 8px; max-width: 480px; }
+.senti-bar { display: flex; gap: 2px; height: 14px; border-radius: 99px; overflow: hidden; }
+.senti-key { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.88rem; }
+.senti-key i { display: inline-block; width: 11px; height: 11px; margin-right: 6px; border-radius: 3px; }
+.s-pos { background: var(--leaf); } .s-neu { background: #868e97; } .s-neg { background: #c23b34; }
+.news { margin: 6px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; font-size: 0.92rem; }
+.news span { display: block; color: var(--muted); font-size: 0.85rem; }
+.risk { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; padding: 0 clamp(22px, 3vw, 32px) 18px; display: grid; gap: 14px; }
+@media (max-width: 640px) {
+  .yr { font-size: 0.8rem; } .yr th, .yr td { padding-left: 8px; } .yr thead th { white-space: normal; }
+  .chk thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .chk tbody tr { display: grid; gap: 7px; padding-block: 14px; border-top: 1px solid var(--line); }
+  .chk tbody th, .chk tbody td, .chk td:nth-child(2) { width: auto; padding: 0; border: 0; }
+}
